@@ -1,0 +1,18 @@
+{
+  "emibackpacked.configuration.title": "EMIBackpacked Configs",
+  "emibackpacked.configuration.section.emibackpacked.common.toml": "EMIBackpacked Configs",
+  "emibackpacked.configuration.section.emibackpacked.common.toml.title": "EMIBackpacked Configs",
+  "emibackpacked.configuration.enableIntegration": "Enable EMI Backpack Integration",
+  "emibackpacked.configuration.debugLog": "Debug Logging",
+  "emibackpacked.configuration.navigationCooldownMs": "Backpack Wheel Navigation Cooldown (ms)",
+  "emibackpacked.configuration.navigationCooldownMs.tooltip": "Minimum interval between wheel page switches in the Backpacked backpack screen.",
+  "emibackpacked.sidebar.type.empty": "Backpack",
+  "emibackpacked.sidebar.mode.slot": "Backpack · Slots",
+  "emibackpacked.sidebar.mode.aggregate": "Backpack · Aggregated",
+  "emibackpacked.sidebar.mode.toggleHint": "Click to switch display mode",
+  "emibackpacked.sidebar.mode.searchHint": "Search results stay aggregated; this mode applies after clearing search",
+  "emibackpacked.sidebar.page.previous": "Previous backpack page",
+  "emibackpacked.sidebar.page.next": "Next backpack page",
+  "emibackpacked.sidebar.scrollHint": "Wheel: turn pages; Shift + wheel: move items",
+  "emibackpacked.sidebar.slot.locked": "Backpack slot locked (%s/%s unlocked)"
+}

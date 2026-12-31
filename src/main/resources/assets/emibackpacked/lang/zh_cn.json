@@ -1,0 +1,18 @@
+{
+  "emibackpacked.configuration.title": "EMIBackpacked 配置",
+  "emibackpacked.configuration.section.emibackpacked.common.toml": "EMIBackpacked 配置",
+  "emibackpacked.configuration.section.emibackpacked.common.toml.title": "EMIBackpacked 配置",
+  "emibackpacked.configuration.enableIntegration": "启用 EMI 背包集成",
+  "emibackpacked.configuration.debugLog": "调试日志",
+  "emibackpacked.configuration.navigationCooldownMs": "背包滚轮翻页冷却（毫秒）",
+  "emibackpacked.configuration.navigationCooldownMs.tooltip": "Backpacked 背包界面内滚轮翻页的最小时间间隔。",
+  "emibackpacked.sidebar.type.empty": "背包",
+  "emibackpacked.sidebar.mode.slot": "背包 · 格子",
+  "emibackpacked.sidebar.mode.aggregate": "背包 · 聚合",
+  "emibackpacked.sidebar.mode.toggleHint": "点击切换显示模式",
+  "emibackpacked.sidebar.mode.searchHint": "搜索期间仍显示聚合结果；清空搜索后应用所选模式",
+  "emibackpacked.sidebar.page.previous": "上一背包页",
+  "emibackpacked.sidebar.page.next": "下一背包页",
+  "emibackpacked.sidebar.scrollHint": "普通滚轮翻页；Shift + 滚轮移动物品",
+  "emibackpacked.sidebar.slot.locked": "背包槽位未解锁（已解锁 %s/%s 格）"
+}

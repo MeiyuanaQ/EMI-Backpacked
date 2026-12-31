@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "com.crispyraccoon.emibackpacked.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "AbstractContainerScreenMixin",
+    "MouseHandlerMixin",
+    "EmiPlayerInventoryMixin",
+    "EmiRecipeFillerMixin",
+    "EmiSidebarsMixin",
+    "SidebarTypeMixin",
+    "SidebarButtonWidgetMixin",
+    "SidebarButtonWidgetAccessor",
+    "SizedButtonWidgetMixin",
+    "EmiScreenManagerSidebarPanelMixin",
+    "EmiScreenManagerLayoutMixin",
+    "EmiScreenManagerStackInteractionMixin",
+    "EmiScreenManagerMouseClickedMixin",
+    "EmiScreenManagerMouseDraggedMixin",
+    "EmiScreenManagerScreenSpaceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
